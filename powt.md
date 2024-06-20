@@ -1,0 +1,9 @@
+POWT
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/6b64951c-0f5c-43e0-905a-6b9e8b256a41)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/46bb2183-71ec-4e11-914b-9ffd13e76d29)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/beb46807-f6d5-424c-8eef-ff036c314583)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/99db6f6a-f0af-4754-9c07-bf997ca8db98)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/714ff05d-b79a-439a-a5db-d727a4536d1c)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/2b1e1aec-1474-449e-8402-5ba0b7a32737)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/be569ed0-783c-4f59-8045-0fe5b34b00f8)
+![image](https://github.com/JakubTraczF/kol2/assets/163517400/05470060-6ed3-4ff9-a65a-a81c4565099c)
